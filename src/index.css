@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --color-industrial-base: #0c0c0c;
+  --color-industrial-steel: #1a1a1a;
+  --color-industrial-accent: #333333;
+  --color-industrial-danger: #7f1d1d;
+  
+  --font-industrial: "Inter", "Roboto", system-ui, sans-serif;
+  
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-sway: sway 4s ease-in-out infinite;
+  --animate-track: track 0.1s linear infinite;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  body {
+    background: var(--color-industrial-base);
+    font-family: var(--font-industrial);
+  }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(0deg) translateX(0); }
+  50% { transform: rotate(0.2deg) translateX(2px); }
+}
+
+@keyframes track {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(100px); }
+}
+
+/* Custom Scrollbar for industrial look */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-industrial-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-industrial-accent);
+}

@@ -1,0 +1,35 @@
+# GAME UPDATE v1.5.0 - THE BACKROOMS DESCENT
+Date: 2026-04-17
+
+## GENERAL CHANGES
+- [package.json] Version updated to 1.5.0.
+- [INFO.txt] Dev logs updated with Backrooms expansion.
+
+## GAMEPLAY & NARRATIVE
+- [EscapePrison.tsx] Added "Fall" trigger: Player now drops through the floor upon exiting the prison cell.
+- [EscapePrison.tsx] Transition Sequence: Added 3s blackout and 2s fade-in into the Backrooms environment.
+- [EscapePrison.tsx] Infinite Level: Implemented procedural 10x10 chunk generation for the Backrooms.
+- [EscapePrison.tsx] Dynamic Loading: Rooms are generated and destroyed relative to player position.
+- [EscapePrison.tsx] Interaction: Added "The Remote Control" (25% spawn chance). Activating it triggers the RUINS state.
+- [EscapePrison.tsx] The Pit: Detailed rounded pit spawns after 10 seconds of gameplay.
+- [EscapePrison.tsx] Permanent State: The world stays in RUINS (fire, debris, darkness) after remote activation.
+
+## AUDIO INTEGRATION (Update v1.5.4)
+- [MainMenu.tsx] Integrated 'menu.mp3' as the main menu theme.
+- [EscapePrison.tsx] Switched prison soundtrack to 'panic.mp3' for increased tension.
+- [EscapePrison.tsx] Added 'shell_open.mp3' for drawer interactions.
+- [EscapePrison.tsx] Added 'key.mp3' for picking up level access keys.
+- [EscapePrison.tsx] Added 'pass.mp3' (Access Granted) and 'pass_dont.mp3' (Access Denied).
+- [EscapePrison.tsx] Implemented 1s cooldown for 'pass_dont.mp3' to prevent audio spam.
+
+## VISUALS & PERFORMANCE (Update v1.5.3)
+- [EscapePrison.tsx] Eliminated light flares: Bloom luminanceThreshold increased (0.5 -> 0.8), ensuring only active light sources glow.
+- [EscapePrison.tsx] Reflection stabilizing: Reduced metalness and mirror on the floor to prevent high-frequency flickering during camera movement.
+- [EscapePrison.tsx] Shadow polishing: Fine-tuned shadow-bias and increased fog density at limits.
+
+## TECHNICAL FIXES (Update v1.5.4)
+- [MainMenu.tsx] Updated version indicator to 1.5.0_STABLE.
+- [UpdateLogsModal.tsx] Synchronized in-game update logs with version 1.5.0 details (Backrooms mechanics, plot twist, lighting).
+- [EscapePrison.tsx] Fixed component hoisting and syntax errors in interaction logic.
+- [EscapeUI.tsx] Fixed duplicate object property names causing build failures.
+- [Global] Updated Tailwind CSS v4 syntax for z-index classes (z-[100] -> z-100).
